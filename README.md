@@ -1,0 +1,14 @@
+# Diário de estudos
+
+Anotações curtas do que eu aprendo e resolvo no dia a dia: infraestrutura, monitoramento,
+Linux, segurança e desenvolvimento. Uma entrada por dia, em `ANO/MÊS/ANO-MÊS-DIA.md`.
+
+Cada entrada tem:
+- **O que fiz / aprendi**: 2 a 5 pontos curtos.
+- **Comando ou trecho do dia**: algo que dá para copiar e usar.
+- **Para lembrar**: a lição em uma frase.
+
+Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
+
+## Entradas
+- [08/12/2026](2026/12/2026-12-08.md): GitHub organizado, ponte Kuma + IA, ordem de pintura do CSS
