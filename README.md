@@ -11,4 +11,5 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [09/12/2026](2026/12/2026-12-09.md): exercício proposto — portas em escuta com `ss`, serviços e logs com systemd
 - [08/12/2026](2026/12/2026-12-08.md): GitHub organizado, ponte Kuma + IA, ordem de pintura do CSS
