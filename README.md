@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [12/12/2026](2026/12/2026-12-12.md): exercício proposto — uso de disco e inodes, maiores diretórios e limpeza do journal
 - [11/12/2026](2026/12/2026-12-11.md): exercício proposto — falhas de login SSH no journal e configuração efetiva do `sshd`
 - [10/12/2026](2026/12/2026-12-10.md): exercício proposto — DNS com `dig`, tempos de requisição com `curl` e validade de certificado TLS
 - [09/12/2026](2026/12/2026-12-09.md): exercício proposto — portas em escuta com `ss`, serviços e logs com systemd
