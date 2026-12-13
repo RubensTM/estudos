@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [13/12/2026](2026/12/2026-12-13.md): exercício proposto — memória com `free` e `vmstat`, processos que mais consomem e OOM killer
 - [12/12/2026](2026/12/2026-12-12.md): exercício proposto — uso de disco e inodes, maiores diretórios e limpeza do journal
 - [11/12/2026](2026/12/2026-12-11.md): exercício proposto — falhas de login SSH no journal e configuração efetiva do `sshd`
 - [10/12/2026](2026/12/2026-12-10.md): exercício proposto — DNS com `dig`, tempos de requisição com `curl` e validade de certificado TLS
