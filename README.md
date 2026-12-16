@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [16/12/2026](2026/12/2026-12-16.md): exercício proposto — diagnóstico de "sem internet" por etapas: placa, gateway, saída e DNS
 - [15/12/2026](2026/12/2026-12-15.md): exercício proposto — permissões de arquivos, programas com SUID e arquivos graváveis por todos em `/etc`
 - [14/12/2026](2026/12/2026-12-14.md): exercício proposto — timers do systemd, cron e conferência da última execução no journal
 - [13/12/2026](2026/12/2026-12-13.md): exercício proposto — memória com `free` e `vmstat`, processos que mais consomem e OOM killer
