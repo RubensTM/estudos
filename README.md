@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [18/12/2026](2026/12/2026-12-18.md): exercício proposto — check de disco com códigos de saída de monitoramento (OK, ALERTA, CRÍTICO, DESCONHECIDO)
 - [17/12/2026](2026/12/2026-12-17.md): exercício proposto — backup com `tar`, conferência com SHA-256 e teste de restauração
 - [16/12/2026](2026/12/2026-12-16.md): exercício proposto — diagnóstico de "sem internet" por etapas: placa, gateway, saída e DNS
 - [15/12/2026](2026/12/2026-12-15.md): exercício proposto — permissões de arquivos, programas com SUID e arquivos graváveis por todos em `/etc`
