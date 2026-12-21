@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [21/12/2026](2026/12/2026-12-21.md): exercício proposto — firewall com `ufw`: política padrão, SSH liberado antes de ativar e só as portas necessárias
 - [20/12/2026](2026/12/2026-12-20.md): exercício proposto — cabeçalhos de segurança HTTP com `curl -sI` e script que aponta os que faltam
 - [19/12/2026](2026/12/2026-12-19.md): exercício proposto — rotação de logs com `logrotate`: simulação com `-d`, rodada forçada e compactação
 - [18/12/2026](2026/12/2026-12-18.md): exercício proposto — check de disco com códigos de saída de monitoramento (OK, ALERTA, CRÍTICO, DESCONHECIDO)
