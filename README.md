@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [24/12/2026](2026/12/2026-12-24.md): exercício proposto — captura de pacotes com `tcpdump`: DNS ao vivo, handshake TCP e gravação/releitura de `.pcap` com filtros
 - [23/12/2026](2026/12/2026-12-23.md): exercício proposto — `fail2ban` para SSH: `jail.local`, `ignoreip`, teste do filtro com `fail2ban-regex` e desbanimento
 - [22/12/2026](2026/12/2026-12-22.md): exercício proposto — latência e perda com `ping`, `traceroute` e `mtr`: como achar (e não se enganar com) o salto problemático
 - [21/12/2026](2026/12/2026-12-21.md): exercício proposto — firewall com `ufw`: política padrão, SSH liberado antes de ativar e só as portas necessárias
