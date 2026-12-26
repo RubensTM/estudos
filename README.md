@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [26/12/2026](2026/12/2026-12-26.md): exercício proposto — `sudo` com privilégio mínimo: `sudo -l`, regra em `sudoers.d` via `visudo`, validação com `visudo -c` e uso do `sudo` no journal
 - [25/12/2026](2026/12/2026-12-25.md): exercício proposto — arquivos abertos com `lsof`: quem usa uma porta, o que um processo tem aberto e arquivo apagado que ainda ocupa disco (`+L1`)
 - [24/12/2026](2026/12/2026-12-24.md): exercício proposto — captura de pacotes com `tcpdump`: DNS ao vivo, handshake TCP e gravação/releitura de `.pcap` com filtros
 - [23/12/2026](2026/12/2026-12-23.md): exercício proposto — `fail2ban` para SSH: `jail.local`, `ignoreip`, teste do filtro com `fail2ban-regex` e desbanimento
