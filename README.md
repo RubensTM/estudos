@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [29/12/2026](2026/12/2026-12-29.md): exercício proposto — reinício automático no systemd: `Restart=on-failure`, limite de tentativas, `NRestarts` e check de unidades com falha
 - [28/12/2026](2026/12/2026-12-28.md): exercício proposto — load average: `uptime` versus `nproc`, CPU ou espera de disco no `vmstat` e check com OK/ALERTA/CRÍTICO
 - [27/12/2026](2026/12/2026-12-27.md): exercício proposto — chaves SSH ed25519: `ssh-keygen`, `ssh-copy-id`, permissões, apelido no `~/.ssh/config` e login por senha desligado com segurança
 - [26/12/2026](2026/12/2026-12-26.md): exercício proposto — `sudo` com privilégio mínimo: `sudo -l`, regra em `sudoers.d` via `visudo`, validação com `visudo -c` e uso do `sudo` no journal
