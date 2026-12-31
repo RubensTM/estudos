@@ -11,6 +11,7 @@ Cada entrada tem:
 Nada aqui tem dado de empresa, senha, IP interno ou nome de cliente.
 
 ## Entradas
+- [31/12/2026](2026/12/2026-12-31.md): exercício proposto — sincronização de hora: `timedatectl`, `chronyc sources`/`tracking`, relógio atrasado de propósito e check de offset com OK/ALERTA/CRÍTICO
 - [30/12/2026](2026/12/2026-12-30.md): exercício proposto — firewall com `nftables`: política `drop` na entrada, SSH liberado, contadores e desfazer agendado para não se trancar fora
 - [29/12/2026](2026/12/2026-12-29.md): exercício proposto — reinício automático no systemd: `Restart=on-failure`, limite de tentativas, `NRestarts` e check de unidades com falha
 - [28/12/2026](2026/12/2026-12-28.md): exercício proposto — load average: `uptime` versus `nproc`, CPU ou espera de disco no `vmstat` e check com OK/ALERTA/CRÍTICO
